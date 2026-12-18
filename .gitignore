@@ -1,0 +1,8 @@
+node_modules/
+*-bundle*.js
+*.glb
+*.blend
+*.blend1
+*.hdr
+.DS_Store
+__pycache__/

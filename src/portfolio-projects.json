@@ -1,0 +1,204 @@
+[
+  {
+    "name": "Homelab",
+    "filename": "Homelab.exe",
+    "type": "Personal Server",
+    "compactSections": true,
+    "icon": [
+      ".oooooooo.",
+      "obbbbbbbbo",
+      "osssbbbbgo",
+      "obbbbbbbbo",
+      ".oooooooo.",
+      "obbbbbbbbo",
+      "osssbbbbgo",
+      "obbbbbbbbo",
+      ".oooooooo.",
+      ".........."
+    ],
+    "url": "https://auth.kirkbala.ca/xp-signin",
+    "process": [
+      "Self-hosted on Ubuntu Server using Docker Compose, Nginx reverse proxying, and an outbound Cloudflare Tunnel with zero open web ports.",
+      "Runs Pi-hole for LAN DNS ad-blocking, Tailscale for private remote access, and 2FA SSO in front of admin apps."
+    ],
+    "lead": [
+      "project-homelab.jpg",
+      "Self-hosted desktop with Jellyfin, Pi-hole, Tailscale, and file manager shortcuts.",
+      405
+    ],
+    "sections": [
+      [
+        "Architecture",
+        "Cloudflare Tunnel -> Ubuntu + Docker + Nginx -> 2FA Gateway + Tailscale + Pi-hole DNS + Jellyfin, File Manager, and Minecraft."
+      ],
+      [
+        "Troubleshooting: power-loss DNS recovery",
+        "After a power loss left the server clock 50 days behind and systemd-resolved blocking port 53, I resynced RTC/NTP, disabled DNSStubListener for Pi-hole, and verified live DNS."
+      ],
+      [
+        "Storage and backups",
+        "A dedicated 2 TB drive stores media and shared files, with automated daily Minecraft backups and dashboard health checks."
+      ]
+    ]
+  },
+  {
+    "name": "Homelab dashboard",
+    "filename": "Homelab Dashboard.exe",
+    "type": "Status/Website",
+    "compactSections": true,
+    "icon": [
+      ".oooooooo.",
+      "obbbbbbbo.",
+      "obgggggbo.",
+      "obgsgggbo.",
+      "obgggggbo.",
+      "obbbbbbso.",
+      ".oooooooo.",
+      "....bb....",
+      "...bbbb...",
+      ".........."
+    ],
+    "url": "https://kirkbala.ca/guest.html",
+    "process": [
+      "Built the desktop, taskbar, and app windows with HTML, CSS, and JavaScript.",
+      "Connected the private dashboard to live Python server metrics and service health checks."
+    ],
+    "lead": [
+      "project-homelab.jpg",
+      "The Homelab desktop and its service shortcuts.",
+      405
+    ],
+    "detail": [
+      "project-homelab-signin.jpg",
+      "The administrator and guest paths at sign-in.",
+      405
+    ],
+    "sections": [
+      [
+        "Two-factor sign-in",
+        "The private desktop requires a password and a one-time code from an authenticator app."
+      ],
+      [
+        "Live Task Manager",
+        "A Python service reports live CPU, memory, GPU, disk, and network activity. Guests see simulated readings."
+      ],
+      [
+        "Service warnings and errors",
+        "One panel flags offline apps, stalled downloads, and low disk space, and shows update and backup results."
+      ]
+    ]
+  },
+  {
+    "name": "Create Your Ripples",
+    "filename": "Create Your Ripples.exe",
+    "type": "Non-Profit / IT",
+    "compactSections": true,
+    "icon": [
+      "...oooo...",
+      "..osssso..",
+      ".osssssso.",
+      ".osbsssso.",
+      "..osssso..",
+      "...oooo...",
+      "...obbo...",
+      "..obbbbo..",
+      "...oooo...",
+      ".........."
+    ],
+    "url": "https://www.cyripples.com/",
+    "process": [
+      "CTO & Technical Lead for a York Region youth-run non-profit backed by $4,000 in funding and an 11-volunteer team.",
+      "Refurbished and donated 50+ computers to disadvantaged youth and led 12 hands-on hardware, coding, and web workshops."
+    ],
+    "lead": [
+      "project-ripples.jpg",
+      "Youth participants assembling and testing refurbished PC hardware during a Create Your Ripples workshop.",
+      540
+    ],
+    "sections": [
+      [
+        "Hardware troubleshooting at scale",
+        "Standardized intake diagnostics, component replacements (RAM, drives, PSUs), OS imaging, and QA checks across 50+ donated desktops and laptops."
+      ],
+      [
+        "Community STEM workshops",
+        "Partnered with local schools and community groups to run device drives and teach PC assembly, troubleshooting, and introductory web dev."
+      ]
+    ]
+  },
+  {
+    "name": "3D Smart Home",
+    "filename": "3D Smart Home.exe",
+    "type": "Blender / 3D",
+    "compactSections": true,
+    "icon": [
+      "....oo....",
+      "...obbo...",
+      "..obbbbo..",
+      ".obbbbbbo.",
+      "obssssssbo",
+      ".osssssso.",
+      ".osbggsgo.",
+      ".osbsssso.",
+      ".oooooooo.",
+      ".........."
+    ],
+    "process": [
+      "Modeled a 3-floor house to scale in Blender 5.2.5 LTS with Cycles OptiX and incremental Python scripts.",
+      "Optimized glTF/GLB exports from 106 MB (2.09M tris) to 14.6 MB (296K tris) with WebP textures for browser rendering."
+    ],
+    "lead": [
+      "project-house.jpg",
+      "Bird's-eye Cycles render of the modeled first floor, furniture, and garage.",
+      720
+    ],
+    "detail": [
+      "project-house-exterior.jpg",
+      "Exterior architectural pass matching original house proportions.",
+      480
+    ],
+    "sections": [
+      [
+        "Modular scene architecture",
+        "Structured floors, toggleable ceilings, and smart light fixtures into separate Blender collections so each object stays independently controllable."
+      ],
+      [
+        "Next milestone",
+        "Completing the remaining rooms and connecting live Home Assistant device states inside a self-hosted Three.js dashboard."
+      ]
+    ]
+  },
+  {
+    "name": "My Desk",
+    "filename": "My Desk.exe",
+    "type": "Website",
+    "compactSections": true,
+    "icon": [
+      "....oo....",
+      "...osso...",
+      "...osso...",
+      "....ss....",
+      "...oooo...",
+      "..obbbbo..",
+      ".obbbbbbo.",
+      ".obbbbbbo.",
+      ".oooooooo.",
+      ".........."
+    ],
+    "process": [
+      "Modeled my actual desk and PC hardware from photos, then exported optimized GLB files.",
+      "Rendered the room, procedural dark-room IBL lighting, and interactive dual monitors in Three.js."
+    ],
+    "lead": [
+      "project-desk.jpg?v=276",
+      "The rendered 3D desk with interactive Windows-style monitors and PC hardware inspector.",
+      450
+    ],
+    "sections": [
+      [
+        "How the desktop works",
+        "A live canvas draws the desktop onto each curved 3D screen, and raycasting turns pointer clicks into desktop coordinates."
+      ]
+    ]
+  }
+]
